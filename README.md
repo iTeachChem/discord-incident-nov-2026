@@ -8,8 +8,6 @@ On the night of **15 November 2026**, someone took over one of our bots and wrec
 
 **Doubts website:** https://iteachchem.github.io/iteachchem-doubts/ lists all 4,416 doubts from the server, by subject and chapter. Its answers lived in the Discord threads, so the website will only work fully again once the messages are restored.
 
-AO recovery a284d3c9d244
-
 ---
 
 ## What happened
