@@ -4,7 +4,7 @@
 
 On the night of **15 November 2026**, someone took over one of our bots and wrecked the server. This page explains what happened, what we've fixed, what we lost, and how you can help.
 
-**Rejoin the server:** https://discord.gg/bNpAqNhAZ
+**Rejoin the server:** https://discord.gg/KgBnb3zx5R
 
 **Doubts website:** https://iteachchem.github.io/iteachchem-doubts/ lists all 4,416 doubts from the server, by subject and chapter. Its answers lived in the Discord threads, so the website will only work fully again once the messages are restored.
 
@@ -79,7 +79,7 @@ The scripts we used are in [`scripts/`](scripts/). Other server admins are welco
 
 **Members:** please request your own Discord data download (User Settings → Data & Privacy → Request Data). When it arrives, share the `Messages` folders for iTeachChem channels with a mod. Put enough of these together and we can rebuild a lot of the old doubt threads.
 
-**Everyone else:** share this page, and share the invite with any student who was removed: https://discord.gg/bNpAqNhAZ
+**Everyone else:** share this page, and share the invite with any student who was removed: https://discord.gg/KgBnb3zx5R
 
 ## What other server admins can learn
 
