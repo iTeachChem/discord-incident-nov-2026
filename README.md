@@ -6,7 +6,7 @@ On the night of **15 November 2026**, someone took over one of our bots and wrec
 
 **Rejoin the server:** https://discord.gg/KgBnb3zx5R
 
-**Doubts website:** https://iteachchem.github.io/iteachchem-doubts/ lists all 4,416 doubts from the server, by subject and chapter. Its answers lived in the Discord threads, so the website will only work fully again once the messages are restored.
+**Doubts website:** https://iteachchem-doubts.pages.dev/ holds 4,419 recovered doubts with their discussions, by subject and chapter. You can search and read them there.
 
 ---
 
@@ -49,7 +49,7 @@ Done within a few hours of the attack:
   - the attacker's "Admin" role is deleted
   - **Wick anti-nuke** is installed, which automatically quarantines anyone who mass-deletes channels or mass-bans members
   - moderators need two-factor authentication for moderator actions
-- **Doubts website** ([iteachchem.github.io/iteachchem-doubts](https://iteachchem.github.io/iteachchem-doubts/)): all 4,416 doubt titles and subject tags are still up, with a work-in-progress notice. The links to the old threads are switched off for now, because they lead to deleted pages.
+- **Doubts website** ([iteachchem-doubts.pages.dev](https://iteachchem-doubts.pages.dev/)): 4,419 doubts are recovered and readable again, with their discussions, on a new site.
 
 The scripts we used are in [`scripts/`](scripts/). Other server admins are welcome to reuse them; see [What other server admins can learn](#what-other-server-admins-can-learn).
 
@@ -64,10 +64,7 @@ The scripts we used are in [`scripts/`](scripts/). Other server admins are welco
 - **YouTube:** https://www.youtube.com/playlist?list=PL5l36jh8Oss7EPz9YQi4N0qpBbEaYTeZn
 - **Spotify:** https://open.spotify.com/show/4RrPnP7V934IpVZTyDucU1
 
-**Doubts:** we're working out how to rebuild them. So far we know that:
-- the server owner's own replies (in about 2,500 threads) are in his May 2026 data download
-- some threads were saved by the Wayback Machine
-- every member's personal Discord data download contains the messages *they* sent
+**Doubts:** 4,419 doubts are back, with their discussions, at https://iteachchem-doubts.pages.dev/
 
 ## Why this matters right now
 
